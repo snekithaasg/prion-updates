@@ -13,3 +13,22 @@ One important thing I learned today was about a Python library called **PyMuPDF*
 I also attended a personal meeting with Karthikeyan Angel to learn about our future plans for data cleaning and analysis. Additionally, I participated in collecting study materials related to MD Pathology from my sister.
 
 "I have also attached the flowchart that I learned today, which explains the data processing and cleaning workflow."
+
+
+10/12/26
+
+<img width="310" height="192" alt="py" src="https://github.com/user-attachments/assets/3b96504b-64d8-4bd3-b4b0-4dacb65a1d1d" />
+
+
+### 10 December 2026 – Daily Progress
+
+Today, I learned the basics of Python, including variables, data types and other fundamental concepts.
+
+I also collected textbook study materials related to **MD Pathology** from my sister. The collected materials cover around 3–4 main subjects and 7 sub-subjects.
+
+The collection also includes details of the subjects, recommended textbooks and their authors.
+
+**Reference:** [MD Pathology – Subjects, Textbooks and Authors](https://chatgpt.com/s/t_6b1a8f0b57388191baa4c60ad0f2a42c)
+
+Additionally, I attended a meeting to discuss the project.
+
